@@ -2,6 +2,8 @@
 
 Predicting a person's annual medical insurance charges from their profile, comparing 10+ regression models, and serving the recommended model through a simple **Streamlit** app.
 
+**[Try the live app](https://suneha-insurance-cost-predictor.streamlit.app/)**: enter a profile and get a predicted charge instantly.
+
 ![Model comparison](model_comparison.png)
 
 ## Problem
@@ -35,6 +37,9 @@ Insurers need to price policies fairly and anticipate high-cost customers. Can m
 ![Actual vs predicted](actual_vs_predicted.png)
 
 ## Run the app
+**Live:** https://suneha-insurance-cost-predictor.streamlit.app/
+
+Or run it locally:
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
